@@ -5,6 +5,7 @@ on:
       - Dockerfile.base
       - README.md
     branches:
+      - main
       - master
       - develop
   schedule:
